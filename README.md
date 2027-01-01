@@ -90,7 +90,7 @@ This theme is released under the MIT license. See the [LICENSE](LICENSE) file fo
 </p>
 
 <p align="center">
-Copyright &copy; 2025
+Copyright &copy; 2025-2027
 <a href="https://github.com/ruslanlap"><b>ruslanlap</b></a>
 </p>
 
